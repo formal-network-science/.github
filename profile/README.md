@@ -13,14 +13,11 @@ with their repositories. The site
 [formal-network-science.github.io](https://formal-network-science.github.io/) draws the whole tree,
 with a card for each entry of the catalogs.
 
-The hubs of inference, on inferring the structure of networks:
+The hubs of methods, one for each task that methods perform on networks:
 
 - [lean4-netsci-community-detection](https://github.com/formal-network-science/lean4-netsci-community-detection):
   community detection, with the papers on the stochastic block model in
-  [lean4-sbm](https://github.com/formal-network-science/lean4-sbm).
-
-The hubs of theory:
-
+  [lean4-sbm](https://github.com/formal-network-science/lean4-sbm);
 - [lean4-netsci-network-generation](https://github.com/formal-network-science/lean4-netsci-network-generation):
   network generation.
 
