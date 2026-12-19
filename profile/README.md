@@ -16,7 +16,7 @@ with a card for each entry of the catalogs.
 The hubs of methods, one for each task that methods perform on networks:
 
 - [lean4-netsci-community-detection](https://github.com/formal-network-science/lean4-netsci-community-detection):
-  community detection, with the papers on the stochastic block model in
+  community detection, with the papers on the stochastic block model of graph-tool in
   [lean4-sbm](https://github.com/formal-network-science/lean4-sbm);
 - [lean4-netsci-network-generation](https://github.com/formal-network-science/lean4-netsci-network-generation):
   network generation.
