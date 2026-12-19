@@ -21,4 +21,15 @@ The hubs of methods, one for each task that methods perform on networks:
 - [lean4-netsci-network-generation](https://github.com/formal-network-science/lean4-netsci-network-generation):
   network generation.
 
+The hubs of theory, one for each kind of general result:
+
+- [lean4-netsci-graph-theory](https://github.com/formal-network-science/lean4-netsci-graph-theory):
+  graph theory;
+- [lean4-netsci-random-graphs](https://github.com/formal-network-science/lean4-netsci-random-graphs):
+  random graphs;
+- [lean4-netsci-spectral](https://github.com/formal-network-science/lean4-netsci-spectral):
+  spectral graph theory;
+- [lean4-netsci-statistics](https://github.com/formal-network-science/lean4-netsci-statistics):
+  the statistics of networks.
+
 Maintainer: The-Anh Vu-Le.
