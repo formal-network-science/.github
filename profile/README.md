@@ -10,7 +10,7 @@ The collection is rooted at
 and the tools. Its README shows the tree of the hubs. A hub holds a library for what its papers
 share and the catalog of the papers it covers, and its README has the checklist of those papers,
 with their repositories. The site
-[formal-network-science.github.io](https://formal-network-science.github.io/) draws the whole tree,
+[formal-network-science.vltanh.me](https://formal-network-science.vltanh.me/) draws the whole tree,
 with a card for each entry of the catalogs.
 
 The hubs of methods, one for each task that methods perform on networks:
