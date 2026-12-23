@@ -19,7 +19,27 @@ The hubs of methods, one for each task that methods perform on networks:
   community detection, with the papers on the stochastic block model of graph-tool in
   [lean4-sbm](https://github.com/formal-network-science/lean4-sbm);
 - [lean4-netsci-network-generation](https://github.com/formal-network-science/lean4-netsci-network-generation):
-  network generation.
+  network generation;
+- [lean4-netsci-centrality](https://github.com/formal-network-science/lean4-netsci-centrality):
+  centrality and ranking;
+- [lean4-netsci-representation-learning](https://github.com/formal-network-science/lean4-netsci-representation-learning):
+  representation learning on graphs;
+- [lean4-netsci-alignment](https://github.com/formal-network-science/lean4-netsci-alignment):
+  network alignment and comparison;
+- [lean4-netsci-reconstruction](https://github.com/formal-network-science/lean4-netsci-reconstruction):
+  network reconstruction and link prediction;
+- [lean4-netsci-anomaly-detection](https://github.com/formal-network-science/lean4-netsci-anomaly-detection):
+  anomaly detection in networks;
+- [lean4-netsci-connectivity](https://github.com/formal-network-science/lean4-netsci-connectivity):
+  connectivity optimization;
+- [lean4-netsci-dense-subgraphs](https://github.com/formal-network-science/lean4-netsci-dense-subgraphs):
+  dense subgraphs;
+- [lean4-netsci-sampling](https://github.com/formal-network-science/lean4-netsci-sampling):
+  sampling and estimation in networks;
+- [lean4-netsci-reduction](https://github.com/formal-network-science/lean4-netsci-reduction):
+  network reduction;
+- [lean4-netsci-signed-networks](https://github.com/formal-network-science/lean4-netsci-signed-networks):
+  signed networks.
 
 The hubs of theory, one for each kind of general result:
 
